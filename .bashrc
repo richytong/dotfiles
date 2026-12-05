@@ -33,11 +33,6 @@ export PATH="$(du "$HOME/.scripts/" | cut -f2 | tr '\n' ':' | sed 's/:*$//'):$PA
 # Adds `~/.local/bin` to path
 export PATH="$HOME/.local/bin:$PATH"
 
-# deno env
-export DENO_INSTALL="$HOME/.deno"
-export DENO_DIR="$DENO_INSTALL"
-export PATH="$DENO_INSTALL/bin:$PATH"
-
 # go env
 export GOPATH="$HOME/code/go"
 export GOBIN="$GOPATH/bin"
@@ -54,31 +49,6 @@ export PATH="$NODE_DIR/bin:$PATH"
 export PATH="$HOME/.pyenv/bin:$PATH"
 export PYENV_ROOT="$HOME/.pyenv"
 export PYENV_VERSION="3.14.6"
-
-# my env
-export CODE_PATH="$HOME/code"
-
-# solum env
-export CHIMAERA_PATH=$HOME/code/chimaera:$HOME/code/rubico:$HOME/code/a-sert:$HOME/code/arimus
-
-# ryt env
-export RYT_PATH=$HOME/code
-
-# jsvu env
-export PATH="$HOME/.jsvu:$PATH"
-
-# dandy env
-export DANDY_ENV="richard_offline"
-export DANDY_DEBUG="1"
-export DANDY_PATH="$HOME/code/dandy"
-export DANDY_CONFIG_PATH="$DANDY_PATH/dandy-config-files/lib"
-
-# arimus env
-export ARIMUS_PATH="$HOME/code/arimus"
-
-# claimyr env
-export DEPLOY_ENV="production"
-export SCRIPT_ENV="production"
 
 # env
 export TEST_ENV="richard_local_test"
